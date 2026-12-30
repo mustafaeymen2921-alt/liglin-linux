@@ -52,4 +52,12 @@ En güncel Live ISO kalıbını sağ taraftaki **[Releases](../../releases)** b�
 Download the latest Live ISO from the **[Releases](../../releases)** section on the right.
 
 ---
+---
+
+## 🙏 Teşekkür ve Saygı Notu / Acknowledgments
+
+**🇹🇷 Türkçe:** Bu projenin temelini oluşturan açık kaynaklı **Arch Linux** ve **`archiso`** altyapısına duyduğumuz saygıdan ötürü, sistemin bazı önyükleme ve arayüz bileşenlerinde orijinal **Arch Linux** logosu ve referans yazıları bilinçli olarak korunmuştur.
+
+**🇬🇧 English:** Out of respect for the open-source **Arch Linux** and **`archiso`** ecosystem that powers this project, the original **Arch Linux** logo and reference texts have been intentionally preserved in certain boot and system components.
+
 **Geliştirici / Developer:** AGSoft | **Lisans / License:** GNU General Public License v3.0 (GPL-3.0)
