@@ -1,7 +1,7 @@
 # liglin-linux
 Lightweight Arch-based Linux Workstation &amp; System Rescue Live ISO with XFCE 4.20, Clonezilla, TestDisk, and full accessibility support (espeakup &amp; brltty). Built by AGSoft.
 # LigLin Linux Workstation & Rescue (v1.0)
-
+Trailer in/Fragman:https://www.youtube.com/watch?v=Rf2_XBiiWgc
 > **"Evde İş İstasyonu, Acilde Kurtarma, Herkese Engelsiz Teknoloji — Engel, Engel Değil!"**  
 > **"Workstation at Home, Rescue in Emergencies, Barrier-Free Tech for Everyone — Disability Is Not a Barrier!"**
 
